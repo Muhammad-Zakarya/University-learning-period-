@@ -2,9 +2,9 @@
  using namespace std;
  int main (){
  	
- 	cout<<"Hello this is muhammad.\n";
- 	cout<<"i am completing my Home task.\n";
- 	cout<<"This is all about escape sequence.\n";              
+ 	cout<<"welcome to the c++ Lab!"<< endl;
+ 	cout<<"You will learn basic output today"<< endl;
+ 	cout<<"Lets learn basic with simple messages" << endl;              
  	return 0;
  	
  }
